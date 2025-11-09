@@ -1,7 +1,7 @@
 from bs4 import BeautifulSoup
 import requests
 import time
-url = "https://www.imdb.com/search/title/?release_date=2007-01-01,2007-12-31"
+url = "https://www.imdb.com/search/title/?title_type=feature&release_date=2007-01-01,2007-12-31"
 
 headers = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -19,10 +19,10 @@ response = requests.get(url, headers=headers)
 if response.status_code == 200:
     soup = BeautifulSoup(response.text, "lxml")
     link_data = soup.find_all("a",class_="ipc-title-link-wrapper",limit=10)
-    for li in link_data:
-        link = li["href"]
-        with open("movie_links.txt","a") as m:
-            m.write(f"https://www.imdb.com/{link}\n")
+    with open("movie_links.txt","w") as m:
+        for li in link_data:
+            link = li["href"]
+            m.write(f"https://www.imdb.com/{link} ")
 else:
     print(f"Failed: {response.status_code}")
     print(response.text)

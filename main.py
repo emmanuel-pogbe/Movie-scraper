@@ -3,31 +3,12 @@ import json
 import requests
 import time
 import random
+
+import helper_func
 dataset = []
 headers = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.5993.90 Safari/537.36"
 }
-def normalize_rating(rating):
-    rating = rating.upper()
-    number = 0
-    try:
-        number = float(rating)
-    except:
-        if "M" in rating:
-            rating = rating.replace("M","")
-            try:
-                number = float(rating)
-                number = number*1000000
-            except:
-                pass
-        if "K" in rating:
-            rating = rating.replace("K","")
-            try:
-                number = float(rating)
-                number = number*1000
-            except:
-                pass
-    return int(number)
 with open("movies.json","r") as f:
     movie_info = json.load(f)
 for movie_data in movie_info:
@@ -44,10 +25,10 @@ for movie_data in movie_info:
 
     voting_field = soup.find("div",class_ = "eNfgcR")
     voting_text = voting_field.get_text()
-    normalized_vote = normalize_rating(voting_text) #Number of votes as an integer
+    normalized_vote = helper_func.normalize_rating(voting_text) #Number of votes as an integer
 
-    smaller_set["Director"] = director
-    smaller_set["Votes"] = normalized_vote
+    smaller_set["director"] = director
+    smaller_set["votes"] = normalized_vote
 
     dataset.append(smaller_set)
     print(f"Done with {movie_data.get('rank')}")

@@ -6,8 +6,8 @@
     "genre": [
       "Drama"
     ],
-    "Director": "Frank Darabont",
-    "Votes": 3100000
+    "director": "Frank Darabont",
+    "votes": 3100000
   },
   {
     "title": "The Godfather",
@@ -17,8 +17,8 @@
       "Crime",
       "Drama"
     ],
-    "Director": "Francis Ford Coppola",
-    "Votes": 2200000
+    "director": "Francis Ford Coppola",
+    "votes": 2200000
   },
   {
     "title": "The Dark Knight",
@@ -29,8 +29,8 @@
       "Crime",
       "Drama"
     ],
-    "Director": "Christopher Nolan",
-    "Votes": 3100000
+    "director": "Christopher Nolan",
+    "votes": 3100000
   },
   {
     "title": "The Godfather Part II",
@@ -40,8 +40,8 @@
       "Crime",
       "Drama"
     ],
-    "Director": "Francis Ford Coppola",
-    "Votes": 1500000
+    "director": "Francis Ford Coppola",
+    "votes": 1500000
   },
   {
     "title": "12 Angry Men",
@@ -51,8 +51,8 @@
       "Crime",
       "Drama"
     ],
-    "Director": "Sidney Lumet",
-    "Votes": 955000
+    "director": "Sidney Lumet",
+    "votes": 955000
   },
   {
     "title": "Schindler's List",
@@ -63,8 +63,8 @@
       "Drama",
       "History"
     ],
-    "Director": "Steven Spielberg",
-    "Votes": 1600000
+    "director": "Steven Spielberg",
+    "votes": 1600000
   },
   {
     "title": "The Lord of the Rings: The Return of the King",
@@ -75,8 +75,8 @@
       "Adventure",
       "Drama"
     ],
-    "Director": "Peter Jackson",
-    "Votes": 2100000
+    "director": "Peter Jackson",
+    "votes": 2100000
   },
   {
     "title": "Pulp Fiction",
@@ -86,8 +86,8 @@
       "Crime",
       "Drama"
     ],
-    "Director": "Quentin Tarantino",
-    "Votes": 2400000
+    "director": "Quentin Tarantino",
+    "votes": 2400000
   },
   {
     "title": "The Lord of the Rings: The Fellowship of the Ring",
@@ -98,8 +98,8 @@
       "Adventure",
       "Drama"
     ],
-    "Director": "Peter Jackson",
-    "Votes": 2200000
+    "director": "Peter Jackson",
+    "votes": 2200000
   },
   {
     "title": "The Good, the Bad and the Ugly",
@@ -109,8 +109,8 @@
       "Adventure",
       "Western"
     ],
-    "Director": "Sergio Leone",
-    "Votes": 872000
+    "director": "Sergio Leone",
+    "votes": 872000
   },
   {
     "title": "Forrest Gump",
@@ -120,8 +120,8 @@
       "Drama",
       "Romance"
     ],
-    "Director": "Robert Zemeckis",
-    "Votes": 2400000
+    "director": "Robert Zemeckis",
+    "votes": 2400000
   },
   {
     "title": "Fight Club",
@@ -130,8 +130,8 @@
     "genre": [
       "Drama"
     ],
-    "Director": "David Fincher",
-    "Votes": 2500000
+    "director": "David Fincher",
+    "votes": 2500000
   },
   {
     "title": "The Lord of the Rings: The Two Towers",
@@ -142,8 +142,8 @@
       "Adventure",
       "Drama"
     ],
-    "Director": "Peter Jackson",
-    "Votes": 1900000
+    "director": "Peter Jackson",
+    "votes": 1900000
   },
   {
     "title": "Inception",
@@ -154,8 +154,8 @@
       "Adventure",
       "Sci-Fi"
     ],
-    "Director": "Christopher Nolan",
-    "Votes": 2700000
+    "director": "Christopher Nolan",
+    "votes": 2700000
   },
   {
     "title": "Star Wars: Episode V - The Empire Strikes Back",
@@ -166,8 +166,8 @@
       "Adventure",
       "Fantasy"
     ],
-    "Director": "Irvin Kershner",
-    "Votes": 1500000
+    "director": "Irvin Kershner",
+    "votes": 1500000
   },
   {
     "title": "The Matrix",
@@ -177,8 +177,8 @@
       "Action",
       "Sci-Fi"
     ],
-    "Director": "Lana Wachowski",
-    "Votes": 2200000
+    "director": "Lana Wachowski",
+    "votes": 2200000
   },
   {
     "title": "Goodfellas",
@@ -189,8 +189,8 @@
       "Crime",
       "Drama"
     ],
-    "Director": "Martin Scorsese",
-    "Votes": 1400000
+    "director": "Martin Scorsese",
+    "votes": 1400000
   },
   {
     "title": "Spider-Man: Across the Spider-Verse",
@@ -201,8 +201,8 @@
       "Action",
       "Adventure"
     ],
-    "Director": "Joaquim Dos Santos",
-    "Votes": 488000
+    "director": "Joaquim Dos Santos",
+    "votes": 488000
   },
   {
     "title": "Interstellar",
@@ -213,8 +213,8 @@
       "Drama",
       "Sci-Fi"
     ],
-    "Director": "Christopher Nolan",
-    "Votes": 2400000
+    "director": "Christopher Nolan",
+    "votes": 2400000
   },
   {
     "title": "One Flew Over the Cuckoo's Nest",
@@ -223,8 +223,8 @@
     "genre": [
       "Drama"
     ],
-    "Director": "Milos Forman",
-    "Votes": 1100000
+    "director": "Milos Forman",
+    "votes": 1100000
   },
   {
     "title": "Se7en",
@@ -235,8 +235,8 @@
       "Drama",
       "Mystery"
     ],
-    "Director": "David Fincher",
-    "Votes": 2000000
+    "director": "David Fincher",
+    "votes": 2000000
   },
   {
     "title": "It's a Wonderful Life",
@@ -247,8 +247,8 @@
       "Family",
       "Fantasy"
     ],
-    "Director": "Frank Capra",
-    "Votes": 537000
+    "director": "Frank Capra",
+    "votes": 537000
   },
   {
     "title": "Seven Samurai",
@@ -258,8 +258,8 @@
       "Action",
       "Drama"
     ],
-    "Director": "Akira Kurosawa",
-    "Votes": 392000
+    "director": "Akira Kurosawa",
+    "votes": 392000
   },
   {
     "title": "The Silence of the Lambs",
@@ -270,8 +270,8 @@
       "Drama",
       "Thriller"
     ],
-    "Director": "Jonathan Demme",
-    "Votes": 1700000
+    "director": "Jonathan Demme",
+    "votes": 1700000
   },
   {
     "title": "Saving Private Ryan",
@@ -281,8 +281,8 @@
       "Drama",
       "War"
     ],
-    "Director": "Steven Spielberg",
-    "Votes": 1600000
+    "director": "Steven Spielberg",
+    "votes": 1600000
   },
   {
     "title": "City of God",
@@ -292,8 +292,8 @@
       "Crime",
       "Drama"
     ],
-    "Director": "K\u00e1tia Lund",
-    "Votes": 853000
+    "director": "K\u00e1tia Lund",
+    "votes": 853000
   },
   {
     "title": "Life Is Beautiful",
@@ -304,8 +304,8 @@
       "Drama",
       "Romance"
     ],
-    "Director": "Roberto Benigni",
-    "Votes": 794000
+    "director": "Roberto Benigni",
+    "votes": 794000
   },
   {
     "title": "The Green Mile",
@@ -316,8 +316,8 @@
       "Drama",
       "Fantasy"
     ],
-    "Director": "Frank Darabont",
-    "Votes": 1500000
+    "director": "Frank Darabont",
+    "votes": 1500000
   },
   {
     "title": "Star Wars: Episode IV - A New Hope",
@@ -328,8 +328,8 @@
       "Adventure",
       "Fantasy"
     ],
-    "Director": "George Lucas",
-    "Votes": 1500000
+    "director": "George Lucas",
+    "votes": 1500000
   },
   {
     "title": "Terminator 2: Judgment Day",
@@ -339,8 +339,8 @@
       "Action",
       "Sci-Fi"
     ],
-    "Director": "James Cameron",
-    "Votes": 1300000
+    "director": "James Cameron",
+    "votes": 1300000
   },
   {
     "title": "Spirited Away",
@@ -351,8 +351,8 @@
       "Adventure",
       "Family"
     ],
-    "Director": "Hayao Miyazaki",
-    "Votes": 938000
+    "director": "Hayao Miyazaki",
+    "votes": 938000
   },
   {
     "title": "Oppenheimer",
@@ -363,8 +363,8 @@
       "Drama",
       "History"
     ],
-    "Director": "Christopher Nolan",
-    "Votes": 954000
+    "director": "Christopher Nolan",
+    "votes": 954000
   },
   {
     "title": "Harakiri",
@@ -375,8 +375,8 @@
       "Drama",
       "Mystery"
     ],
-    "Director": "Masaki Kobayashi",
-    "Votes": 84000
+    "director": "Masaki Kobayashi",
+    "votes": 84000
   },
   {
     "title": "Back to the Future",
@@ -387,8 +387,8 @@
       "Comedy",
       "Sci-Fi"
     ],
-    "Director": "Robert Zemeckis",
-    "Votes": 1400000
+    "director": "Robert Zemeckis",
+    "votes": 1400000
   },
   {
     "title": "The Pianist",
@@ -399,8 +399,8 @@
       "Drama",
       "Music"
     ],
-    "Director": "Roman Polanski",
-    "Votes": 989000
+    "director": "Roman Polanski",
+    "votes": 989000
   },
   {
     "title": "Psycho",
@@ -411,8 +411,8 @@
       "Mystery",
       "Thriller"
     ],
-    "Director": "Alfred Hitchcock",
-    "Votes": 770000
+    "director": "Alfred Hitchcock",
+    "votes": 770000
   },
   {
     "title": "Parasite",
@@ -422,8 +422,8 @@
       "Drama",
       "Thriller"
     ],
-    "Director": "Bong Joon Ho",
-    "Votes": 1100000
+    "director": "Bong Joon Ho",
+    "votes": 1100000
   },
   {
     "title": "Gladiator",
@@ -434,8 +434,8 @@
       "Adventure",
       "Drama"
     ],
-    "Director": "Ridley Scott",
-    "Votes": 1800000
+    "director": "Ridley Scott",
+    "votes": 1800000
   },
   {
     "title": "The Lion King",
@@ -446,8 +446,8 @@
       "Adventure",
       "Drama"
     ],
-    "Director": "Roger Allers",
-    "Votes": 1200000
+    "director": "Roger Allers",
+    "votes": 1200000
   },
   {
     "title": "L\u00e9on: The Professional",
@@ -458,8 +458,8 @@
       "Crime",
       "Drama"
     ],
-    "Director": "Luc Besson",
-    "Votes": 1300000
+    "director": "Luc Besson",
+    "votes": 1300000
   },
   {
     "title": "American History X",
@@ -469,8 +469,8 @@
       "Crime",
       "Drama"
     ],
-    "Director": "Tony Kaye",
-    "Votes": 1300000
+    "director": "Tony Kaye",
+    "votes": 1300000
   },
   {
     "title": "The Departed",
@@ -481,8 +481,8 @@
       "Drama",
       "Thriller"
     ],
-    "Director": "Martin Scorsese",
-    "Votes": 1500000
+    "director": "Martin Scorsese",
+    "votes": 1500000
   },
   {
     "title": "Whiplash",
@@ -492,8 +492,8 @@
       "Drama",
       "Music"
     ],
-    "Director": "Damien Chazelle",
-    "Votes": 1100000
+    "director": "Damien Chazelle",
+    "votes": 1100000
   },
   {
     "title": "The Prestige",
@@ -504,8 +504,8 @@
       "Mystery",
       "Sci-Fi"
     ],
-    "Director": "Christopher Nolan",
-    "Votes": 1500000
+    "director": "Christopher Nolan",
+    "votes": 1500000
   },
   {
     "title": "The Usual Suspects",
@@ -516,8 +516,8 @@
       "Drama",
       "Mystery"
     ],
-    "Director": "Bryan Singer",
-    "Votes": 1200000
+    "director": "Bryan Singer",
+    "votes": 1200000
   },
   {
     "title": "Grave of the Fireflies",
@@ -526,8 +526,8 @@
     "genre": [
       "Animation"
     ],
-    "Director": "Isao Takahata",
-    "Votes": 366000
+    "director": "Isao Takahata",
+    "votes": 366000
   },
   {
     "title": "Casablanca",
@@ -538,8 +538,8 @@
       "Romance",
       "War"
     ],
-    "Director": "Michael Curtiz",
-    "Votes": 643000
+    "director": "Michael Curtiz",
+    "votes": 643000
   },
   {
     "title": "The Intouchables",
@@ -550,8 +550,8 @@
       "Comedy",
       "Drama"
     ],
-    "Director": "Olivier Nakache",
-    "Votes": 1000000
+    "director": "Olivier Nakache",
+    "votes": 1000000
   },
   {
     "title": "Modern Times",
@@ -562,8 +562,8 @@
       "Drama",
       "Romance"
     ],
-    "Director": "Charles Chaplin",
-    "Votes": 278000
+    "director": "Charles Chaplin",
+    "votes": 278000
   },
   {
     "title": "Cinema Paradiso",
@@ -573,8 +573,8 @@
       "Drama",
       "Romance"
     ],
-    "Director": "Giuseppe Tornatore",
-    "Votes": 309000
+    "director": "Giuseppe Tornatore",
+    "votes": 309000
   },
   {
     "title": "Once Upon a Time in the West",
@@ -583,8 +583,8 @@
     "genre": [
       "Western"
     ],
-    "Director": "Sergio Leone",
-    "Votes": 376000
+    "director": "Sergio Leone",
+    "votes": 376000
   },
   {
     "title": "Rear Window",
@@ -594,8 +594,8 @@
       "Mystery",
       "Thriller"
     ],
-    "Director": "Alfred Hitchcock",
-    "Votes": 557000
+    "director": "Alfred Hitchcock",
+    "votes": 557000
   },
   {
     "title": "Alien",
@@ -605,8 +605,8 @@
       "Horror",
       "Sci-Fi"
     ],
-    "Director": "Ridley Scott",
-    "Votes": 1000000
+    "director": "Ridley Scott",
+    "votes": 1000000
   },
   {
     "title": "City Lights",
@@ -617,8 +617,8 @@
       "Drama",
       "Romance"
     ],
-    "Director": "Charles Chaplin",
-    "Votes": 211000
+    "director": "Charles Chaplin",
+    "votes": 211000
   },
   {
     "title": "Django Unchained",
@@ -628,8 +628,8 @@
       "Drama",
       "Western"
     ],
-    "Director": "Quentin Tarantino",
-    "Votes": 1800000
+    "director": "Quentin Tarantino",
+    "votes": 1800000
   },
   {
     "title": "Apocalypse Now",
@@ -640,8 +640,8 @@
       "Mystery",
       "War"
     ],
-    "Director": "Francis Ford Coppola",
-    "Votes": 755000
+    "director": "Francis Ford Coppola",
+    "votes": 755000
   },
   {
     "title": "Memento",
@@ -651,8 +651,8 @@
       "Mystery",
       "Thriller"
     ],
-    "Director": "Christopher Nolan",
-    "Votes": 1400000
+    "director": "Christopher Nolan",
+    "votes": 1400000
   },
   {
     "title": "Indiana Jones and the Raiders of the Lost Ark",
@@ -662,8 +662,8 @@
       "Action",
       "Adventure"
     ],
-    "Director": "Steven Spielberg",
-    "Votes": 1100000
+    "director": "Steven Spielberg",
+    "votes": 1100000
   },
   {
     "title": "WALL\u00b7E",
@@ -674,8 +674,8 @@
       "Adventure",
       "Family"
     ],
-    "Director": "Andrew Stanton",
-    "Votes": 1300000
+    "director": "Andrew Stanton",
+    "votes": 1300000
   },
   {
     "title": "The Lives of Others",
@@ -686,8 +686,8 @@
       "Mystery",
       "Thriller"
     ],
-    "Director": "Florian Henckel von Donnersmarck",
-    "Votes": 434000
+    "director": "Florian Henckel von Donnersmarck",
+    "votes": 434000
   },
   {
     "title": "Sunset Blvd.",
@@ -697,8 +697,8 @@
       "Drama",
       "Film-Noir"
     ],
-    "Director": "Billy Wilder",
-    "Votes": 254000
+    "director": "Billy Wilder",
+    "votes": 254000
   },
   {
     "title": "Paths of Glory",
@@ -708,8 +708,8 @@
       "Drama",
       "War"
     ],
-    "Director": "Stanley Kubrick",
-    "Votes": 232000
+    "director": "Stanley Kubrick",
+    "votes": 232000
   },
   {
     "title": "Avengers: Infinity War",
@@ -720,8 +720,8 @@
       "Adventure",
       "Sci-Fi"
     ],
-    "Director": "Anthony Russo",
-    "Votes": 1300000
+    "director": "Anthony Russo",
+    "votes": 1300000
   },
   {
     "title": "The Shining",
@@ -731,8 +731,8 @@
       "Drama",
       "Horror"
     ],
-    "Director": "Stanley Kubrick",
-    "Votes": 1200000
+    "director": "Stanley Kubrick",
+    "votes": 1200000
   },
   {
     "title": "The Great Dictator",
@@ -743,8 +743,8 @@
       "Drama",
       "War"
     ],
-    "Director": "Charles Chaplin",
-    "Votes": 253000
+    "director": "Charles Chaplin",
+    "votes": 253000
   },
   {
     "title": "Witness for the Prosecution",
@@ -755,8 +755,8 @@
       "Drama",
       "Mystery"
     ],
-    "Director": "Billy Wilder",
-    "Votes": 155000
+    "director": "Billy Wilder",
+    "votes": 155000
   },
   {
     "title": "Spider-Man: Into the Spider-Verse",
@@ -767,8 +767,8 @@
       "Action",
       "Adventure"
     ],
-    "Director": "Bob Persichetti",
-    "Votes": 758000
+    "director": "Bob Persichetti",
+    "votes": 758000
   },
   {
     "title": "Aliens",
@@ -779,8 +779,8 @@
       "Adventure",
       "Sci-Fi"
     ],
-    "Director": "James Cameron",
-    "Votes": 825000
+    "director": "James Cameron",
+    "votes": 825000
   },
   {
     "title": "Inglourious Basterds",
@@ -791,8 +791,8 @@
       "Drama",
       "War"
     ],
-    "Director": "Quentin Tarantino",
-    "Votes": 1700000
+    "director": "Quentin Tarantino",
+    "votes": 1700000
   },
   {
     "title": "The Dark Knight Rises",
@@ -802,8 +802,8 @@
       "Action",
       "Drama"
     ],
-    "Director": "Christopher Nolan",
-    "Votes": 2000000
+    "director": "Christopher Nolan",
+    "votes": 2000000
   },
   {
     "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
@@ -813,8 +813,8 @@
       "Comedy",
       "War"
     ],
-    "Director": "Stanley Kubrick",
-    "Votes": 545000
+    "director": "Stanley Kubrick",
+    "votes": 545000
   },
   {
     "title": "Oldboy",
@@ -825,8 +825,8 @@
       "Drama",
       "Mystery"
     ],
-    "Director": "Park Chan-wook",
-    "Votes": 699000
+    "director": "Park Chan-wook",
+    "votes": 699000
   },
   {
     "title": "Coco",
@@ -837,8 +837,8 @@
       "Adventure",
       "Comedy"
     ],
-    "Director": "Adrian Molina",
-    "Votes": 677000
+    "director": "Adrian Molina",
+    "votes": 677000
   },
   {
     "title": "Amadeus",
@@ -849,8 +849,8 @@
       "Drama",
       "Music"
     ],
-    "Director": "Milos Forman",
-    "Votes": 457000
+    "director": "Milos Forman",
+    "votes": 457000
   },
   {
     "title": "The Boat",
@@ -860,8 +860,8 @@
       "Drama",
       "War"
     ],
-    "Director": "Wolfgang Petersen",
-    "Votes": 283000
+    "director": "Wolfgang Petersen",
+    "votes": 283000
   },
   {
     "title": "Avengers: Endgame",
@@ -872,8 +872,8 @@
       "Adventure",
       "Drama"
     ],
-    "Director": "Anthony Russo",
-    "Votes": 1400000
+    "director": "Anthony Russo",
+    "votes": 1400000
   },
   {
     "title": "Joker",
@@ -884,8 +884,8 @@
       "Drama",
       "Thriller"
     ],
-    "Director": "Todd Phillips",
-    "Votes": 1700000
+    "director": "Todd Phillips",
+    "votes": 1700000
   },
   {
     "title": "Your Name.",
@@ -896,8 +896,8 @@
       "Drama",
       "Fantasy"
     ],
-    "Director": "Makoto Shinkai",
-    "Votes": 374000
+    "director": "Makoto Shinkai",
+    "votes": 374000
   },
   {
     "title": "3 Idiots",
@@ -907,8 +907,8 @@
       "Comedy",
       "Drama"
     ],
-    "Director": "Rajkumar Hirani",
-    "Votes": 471000
+    "director": "Rajkumar Hirani",
+    "votes": 471000
   },
   {
     "title": "High and Low",
@@ -919,8 +919,8 @@
       "Drama",
       "Mystery"
     ],
-    "Director": "Akira Kurosawa",
-    "Votes": 65000
+    "director": "Akira Kurosawa",
+    "votes": 65000
   },
   {
     "title": "Capernaum",
@@ -929,8 +929,8 @@
     "genre": [
       "Drama"
     ],
-    "Director": "Nadine Labaki",
-    "Votes": 120000
+    "director": "Nadine Labaki",
+    "votes": 120000
   },
   {
     "title": "Come and See",
@@ -941,8 +941,8 @@
       "Thriller",
       "War"
     ],
-    "Director": "Elem Klimov",
-    "Votes": 117000
+    "director": "Elem Klimov",
+    "votes": 117000
   },
   {
     "title": "Toy Story",
@@ -953,8 +953,8 @@
       "Adventure",
       "Comedy"
     ],
-    "Director": "John Lasseter",
-    "Votes": 1100000
+    "director": "John Lasseter",
+    "votes": 1100000
   },
   {
     "title": "American Beauty",
@@ -963,8 +963,8 @@
     "genre": [
       "Drama"
     ],
-    "Director": "Sam Mendes",
-    "Votes": 1300000
+    "director": "Sam Mendes",
+    "votes": 1300000
   },
   {
     "title": "Braveheart",
@@ -975,8 +975,8 @@
       "Drama",
       "History"
     ],
-    "Director": "Mel Gibson",
-    "Votes": 1100000
+    "director": "Mel Gibson",
+    "votes": 1100000
   },
   {
     "title": "Princess Mononoke",
@@ -987,8 +987,8 @@
       "Action",
       "Adventure"
     ],
-    "Director": "Hayao Miyazaki",
-    "Votes": 472000
+    "director": "Hayao Miyazaki",
+    "votes": 472000
   },
   {
     "title": "Good Will Hunting",
@@ -998,8 +998,8 @@
       "Drama",
       "Romance"
     ],
-    "Director": "Gus Van Sant",
-    "Votes": 1200000
+    "director": "Gus Van Sant",
+    "votes": 1200000
   },
   {
     "title": "Once Upon a Time in America",
@@ -1009,8 +1009,8 @@
       "Crime",
       "Drama"
     ],
-    "Director": "Sergio Leone",
-    "Votes": 402000
+    "director": "Sergio Leone",
+    "votes": 402000
   },
   {
     "title": "Singin' in the Rain",
@@ -1021,8 +1021,8 @@
       "Musical",
       "Romance"
     ],
-    "Director": "Stanley Donen",
-    "Votes": 277000
+    "director": "Stanley Donen",
+    "votes": 277000
   },
   {
     "title": "Requiem for a Dream",
@@ -1031,8 +1031,8 @@
     "genre": [
       "Drama"
     ],
-    "Director": "Darren Aronofsky",
-    "Votes": 956000
+    "director": "Darren Aronofsky",
+    "votes": 956000
   },
   {
     "title": "Toy Story 3",
@@ -1043,8 +1043,8 @@
       "Adventure",
       "Comedy"
     ],
-    "Director": "Lee Unkrich",
-    "Votes": 950000
+    "director": "Lee Unkrich",
+    "votes": 950000
   },
   {
     "title": "Star Wars: Episode VI - Return of the Jedi",
@@ -1055,8 +1055,8 @@
       "Adventure",
       "Fantasy"
     ],
-    "Director": "Richard Marquand",
-    "Votes": 1200000
+    "director": "Richard Marquand",
+    "votes": 1200000
   },
   {
     "title": "Eternal Sunshine of the Spotless Mind",
@@ -1067,8 +1067,8 @@
       "Romance",
       "Sci-Fi"
     ],
-    "Director": "Michel Gondry",
-    "Votes": 1200000
+    "director": "Michel Gondry",
+    "votes": 1200000
   },
   {
     "title": "2001: A Space Odyssey",
@@ -1078,8 +1078,8 @@
       "Adventure",
       "Sci-Fi"
     ],
-    "Director": "Stanley Kubrick",
-    "Votes": 768000
+    "director": "Stanley Kubrick",
+    "votes": 768000
   },
   {
     "title": "The Hunt",
@@ -1088,8 +1088,8 @@
     "genre": [
       "Drama"
     ],
-    "Director": "Thomas Vinterberg",
-    "Votes": 399000
+    "director": "Thomas Vinterberg",
+    "votes": 399000
   },
   {
     "title": "Reservoir Dogs",
@@ -1099,8 +1099,8 @@
       "Crime",
       "Thriller"
     ],
-    "Director": "Quentin Tarantino",
-    "Votes": 1200000
+    "director": "Quentin Tarantino",
+    "votes": 1200000
   },
   {
     "title": "Ikiru",
@@ -1109,8 +1109,8 @@
     "genre": [
       "Drama"
     ],
-    "Director": "Akira Kurosawa",
-    "Votes": 100000
+    "director": "Akira Kurosawa",
+    "votes": 100000
   },
   {
     "title": "Lawrence of Arabia",
@@ -1121,8 +1121,8 @@
       "Biography",
       "Drama"
     ],
-    "Director": "David Lean",
-    "Votes": 335000
+    "director": "David Lean",
+    "votes": 335000
   },
   {
     "title": "Citizen Kane",
@@ -1132,8 +1132,8 @@
       "Drama",
       "Mystery"
     ],
-    "Director": "Orson Welles",
-    "Votes": 488000
+    "director": "Orson Welles",
+    "votes": 488000
   },
   {
     "title": "M",
@@ -1144,7 +1144,7 @@
       "Mystery",
       "Thriller"
     ],
-    "Director": "Fritz Lang",
-    "Votes": 180000
+    "director": "Fritz Lang",
+    "votes": 180000
   }
 ]
