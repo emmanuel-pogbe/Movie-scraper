@@ -1,6 +1,8 @@
-#Python script to test blocks of code
+from bs4 import BeautifulSoup
 import json
-x =[{1:2},{2:3}]
-with open("new_movie.json","w") as w:
-    json.dump(x,w,indent=2)
-print("done")
+import requests
+url = "https://rexclarkeadventures.com/urhobo-tribe-in-delta-state/"
+response = requests.get(url=url)
+text = response.text
+soup = BeautifulSoup(text,"lxml")
+print(soup.prettify())
